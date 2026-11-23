@@ -1,0 +1,12 @@
+# Nada de esto se sube a Google Cloud
+.env
+.env.*
+!.env.example
+review/
+epsilon-v1/
+imagenes-inspiracion/
+.claude/
+*.zip
+*.md
+iniciar-epsilon.cmd
+node_modules/

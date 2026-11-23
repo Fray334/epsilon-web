@@ -1,0 +1,9 @@
+.env
+.env.*
+review/
+epsilon-v1/
+imagenes-inspiracion/
+.claude/
+*.zip
+*.md
+node_modules/

@@ -1,0 +1,17 @@
+# Secretos: la llave de Gemini vive en .env y en Secret Manager, nunca en el repo
+.env
+.env.*
+!.env.example
+
+# Material de trabajo pesado o privado
+review/
+imagenes-inspiracion/
+epsilon-v1/
+cartas/
+*.zip
+
+# Herramientas locales
+.claude/
+node_modules/
+.DS_Store
+Thumbs.db
